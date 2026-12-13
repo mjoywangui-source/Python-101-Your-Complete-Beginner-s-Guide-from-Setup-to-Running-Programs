@@ -1,0 +1,23 @@
+## Introduction to Python 
+## Overview 
+This project introduces python and its applications using a macbook. Its designed to build a foundation to beginners who are starting their journey in programming and data analysis.
+
+## Leanring Objectives 
+1. To understand what is python 
+2. Learn the importance of python and its applications
+3. Learn how to setup python and run codes on terminal and different platforms 
+4. Develop cofidence in writing and running codes
+
+## Tools Used
+- Python
+- Terminal
+- Visual studio code
+
+## Guide
+Step by Step guide is found in the link to Medium where there is a comprehensive guide with user friendly language for better understanding.
+
+## Author
+Joy Wangui
+®
+
+
