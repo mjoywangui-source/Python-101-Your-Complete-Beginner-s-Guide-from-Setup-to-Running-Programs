@@ -2,7 +2,7 @@
 ## Overview 
 This project introduces python and its applications using a macbook. Its designed to build a foundation to beginners who are starting their journey in programming and data analysis.
 
-## Leanring Objectives 
+## Learning Objectives 
 1. To understand what is python 
 2. Learn the importance of python and its applications
 3. Learn how to setup python and run codes on terminal and different platforms 
