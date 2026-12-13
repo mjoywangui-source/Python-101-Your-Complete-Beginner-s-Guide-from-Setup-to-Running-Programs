@@ -15,6 +15,7 @@ This project introduces python and its applications using a macbook. Its designe
 
 ## Guide
 Step by Step guide is found in the link to Medium where there is a comprehensive guide with user friendly language for better understanding.
+https://medium.com/@mjoywangui/python-101-your-complete-beginners-guide-from-setup-to-running-programs-dce1ceb6704b?sharedUserId=mjoywangui
 
 ## Author
 Joy Wangui
