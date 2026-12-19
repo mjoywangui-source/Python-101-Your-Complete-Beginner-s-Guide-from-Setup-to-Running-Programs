@@ -1,6 +1,6 @@
 ## Introduction to Python 
 ## Overview 
-This project introduces python and its applications using a macbook. Its designed to build a foundation to beginners who are starting their journey in programming and data analysis.
+This project is an introduction to python and its applications using a macbook. Its designed to build a foundation to beginners who are starting their journey in programming and data analysis.
 
 ## Learning Objectives 
 1. To understand what is python 
