@@ -6,7 +6,7 @@ This project is an introduction to python and its applications using a macbook. 
 1. To understand what is python 
 2. Learn the importance of python and its applications
 3. Learn how to setup python and run codes on terminal and different platforms 
-4. Develop cofidence in writing and running codes
+4. Develop confidence in cleaning ,creating readable codes in python
 
 ## Tools Used
 - Python
